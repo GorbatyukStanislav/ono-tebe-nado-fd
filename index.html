@@ -14,7 +14,7 @@
     <header class="header">
       <nav class="header__menu">
             <ul class="header__menu-list">
-              <li class="header__menu-item header__menu-item--active header__menu-item--first-item">
+              <li class="header__menu-item header__menu-item-active header__links-list-item_no-bullit">
                 <a class="header__menu-link">главная</a>
               </li>
               <li class="header__menu-item">
@@ -33,7 +33,7 @@
             alt="слова оно тебе надо в квадратной рамке">
         </a>
 
-        <address class="header_address">
+        <address class="address header_address">
           <a class="address-link" href="tel:+99995555555">+9 999 555 5555</a>
           <a class="address-link" href="mailto:info@sobaka.ge">info@sobaka.ge</a>
           <p>наб. Принсенграхт 263-</p>
@@ -72,9 +72,9 @@
             <a class="card-link " href="#0">
               <article class="lots__card-list-article card_type_film">
                 <div class="overlay"></div>
-                <p class="card__title">
+                <h3 class="card__title">
                   фильм режиссёра, который бросил киношколу
-                </p>
+                </h3>
                 <p class="card_text">
                   Не просто бросил, а ушёл с первой лекции. Какой была бы
                   ваша ставка, если бы вы не знали, что режиссёр — Пол
@@ -87,10 +87,10 @@
             <a class="card-link" href="#0">
               <article class="lots__card-list-article card_type_book">
                 <div class="overlay"></div>
-                <p class="card__title">
+                <h3 class="card__title">
                   Книга, где описан один скучный день из жизни рекламного
                   агента
-                </p>
+                </h3>
                 <p class="card_text">
                   Объёмом почти в тысячу страниц. Иногда без знаков
                   препинания и с переходами на древнеанглийский. В ней
@@ -107,10 +107,10 @@
               <a class="card-link" href="#0">
                 <article class="lots__card-list-article card_type_picture">
                   <div class="overlay"></div>
-                  <p class="card__title">
+                  <h3 class="card__title">
                   Картина, которую повторит даже 5-летний сын маминой
                   подруги
-                  </p>
+                  </h3>
                   <p class="card_text">
                   Ну действительно, там линия, тут кружочек, а здесь и
                   вовсе что-то похожее на инфузорию-туфельку. Никаких
@@ -131,13 +131,16 @@
       <section class="about">
         <div class="about__column">
           <div class="about_logo-background">
-            <img class="about__logo-image" src="./images/logo-white.svg" alt="">
+            <img 
+              class="about__logo-image" 
+              src="./images/logo-white.svg" 
+              alt="слова оно тебе надо в квадратной рамке">
           </div>
 
           <div class="about__right-column">
-            <p class="about__title">
+            <h2 class="about__title">
               об аукционе
-            </p>
+            </h2>
             <div class="about__text">
               <p>
                 Здесь вы не встретите очередное пафосное собрание
@@ -164,7 +167,7 @@
     </main>
 
     <footer class="footer">
-      <address class="footer_address">
+      <address class="address">
         <a class="address-link" href="tel:+99995555555">+9 999 555 5555</a>
         <a class="address-link" href="mailto:info@sobaka.ge">info@sobaka.ge</a>
         <p>наб. Принсенграхт 263-265,</p>
@@ -186,14 +189,28 @@
         </nav>
 
         <ul class="footer__social-list">
-          <li class="footer__social-list-item">
-            <a href="#0"> <img src="./images/yt.svg" alt="иконка ютуб"></a>
+          <li>
+            <a href="#0"> 
+              <img 
+                class="footer__social-list-image"
+                src="./images/yt.svg" 
+                alt="иконка ютуб"></a>
           </li>
-          <li class="footer__social-list-item">
-            <a href="#0"><img src="./images/vk.svg" alt="иконка вконтакте"></a>
+          <li>
+            <a href="#0">
+              <img 
+                class="footer__social-list-image"
+                src="./images/vk.svg" 
+                alt="иконка вконтакте">
+            </a>
           </li>
-          <li class="footer__social-list-item">
-            <a href="#0"><img src="./images/pinterest.svg" alt="иконка пинтерест"></a>
+          <li>
+            <a href="#0">
+              <img 
+                class="footer__social-list-image"
+                src="./images/pinterest.svg" 
+                alt="иконка пинтерест">
+            </a>
           </li>
         </ul>
     </footer>
