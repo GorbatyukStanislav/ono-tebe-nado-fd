@@ -6,8 +6,8 @@
 }
 
 .header__logo {
-  height: 105px;  
-  width: 138px; 
+  height: 105px;
+  width: 138px;
 }
 
 .header__menu {
@@ -21,7 +21,7 @@
   list-style: circle;
 }
 
-.header__menu-item--first-item  {
+.header__menu-item--first-item {
   list-style: none
 }
 
@@ -99,7 +99,6 @@
 .description {
   align-items: center;
   position: relative;
-  display: flex;
   display: grid;
   grid-template-columns: 2fr 1fr;
 }
@@ -113,7 +112,7 @@
   word-spacing: 20px;
 }
 
-.letter-spacing-extended  {
+.letter-spacing-extended {
   margin-right: 23px;
 }
 
